@@ -1,5 +1,4 @@
-::: {align="center"}
-# Hemant Pratap Singh
+
 
 ### Aspiring Full-Stack Developer · AI Engineering Learner · Software Builder
 
