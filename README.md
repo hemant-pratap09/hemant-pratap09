@@ -72,16 +72,12 @@ I'm a beginner developer learning to design and build useful software through ha
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hemant-pratap09&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0d1117&title_color=c4a7ff&icon_color=c4a7ff&text_color=c9d1d9" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemant-pratap09&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=c4a7ff&text_color=c9d1d9" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=hemant-pratap09&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0d1117&title_color=c4a7ff&icon_color=c4a7ff&text_color=c9d1d9" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hemant-pratap09&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=c4a7ff&text_color=c9d1d9" alt="Most used languages" />
 </p>
 
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=hemant-pratap09&theme=tokyonight&hide_border=true&background=0D1117&ring=C4A7FF&fire=C4A7FF&currStreakLabel=C4A7FF" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-stats-extended.vercel.app/graph?username=hemant-pratap09&bg_color=0d1117&color=c9d1d9&line=9b7bdb&point=c4a7ff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 </p>
 
 ## Current Focus
