@@ -81,7 +81,7 @@ I'm a beginner developer learning to design and build useful software through ha
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hemant-pratap09&bg_color=0d1117&color=c9d1d9&line=9b7bdb&point=c4a7ff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+  <img width="95%" src="https://github-stats-extended.vercel.app/graph?username=hemant-pratap09&bg_color=0d1117&color=c9d1d9&line=9b7bdb&point=c4a7ff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 </p>
 
 ## Current Focus
